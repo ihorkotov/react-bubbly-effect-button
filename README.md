@@ -1,2 +1,48 @@
 # react-bubbly-effect-button
+> Bubbling effect on buttons
+
+[![NPM](https://img.shields.io/npm/v/react-bubbly-effect-button.svg)](https://www.npmjs.com/package/react-bubbly-effect-button) [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
+## Intro
+
+<p align="center">
+  <img width="400" src="https://github.com/ihorkotov/react-bubbly-effect-button/blob/main/demo.gif">
+</p>
+
+## Install
+
+```bash
+npm install react-bubbly-effect-button --save
+```
+
+If you prefer yarn then
+
+```bash
+yarn react-bubbly-effect-button
+```
+
+## Props
+
+| Property      | Type | Default | Description
+| ----------- | ----------- | ----------- | ----------- |
+| text      | string       | 'Dummy       | Button text      |
+| bgColor      | string       | #ff2e2e       | Button and particle color       |
+| color   | string        | white       | Button text color       |
+| onClick   | func        | null       | Callback for on click for the button    |
+
+
+
+```jsx
+import React from 'react'
+import ReactBubblyEffectButton from "react-bubbly-effect-button";
+
+const onClick = () => {
+  console.log('Clicked')
+}
+
+const BubblyButton = () => {
+  return <ReactBubblyEffectButton text="Click here" color='#fff' bgColor='#ff0081' onClick={onClick} />
+}
+
+export default BubblyButton;
+```
 
